@@ -1,7 +1,10 @@
 {
-  "name": "raindrop-io-mcp-server",
+  "name": "@iflow-mcp/raindrop-io-mcp-server",
   "version": "1.0.0",
   "type": "module",
+  "bin": {
+    "raindrop-io-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
